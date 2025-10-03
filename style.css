@@ -1,0 +1,73 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+    background: #f0f4f8;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.jatekter {
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    grid-template-rows: repeat(3, 80px);
+    gap: 10px;
+}
+
+.gomb {
+  background: linear-gradient(135deg, #60a5fa, #3b82f6);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 16px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.gomb:hover {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+
+.jatekter{
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    grid-template-rows: repeat(3,80px);
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.lampa.fel { background-color: yellow; }
+.lampa.le  { background-color: blue; }
+
+.lampa {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+#statusz {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  color: #333;
+}
+
+#statusz.nyert {
+  color: green;
+}
+
+#statusz.vesztett {
+  color: red;
+}
